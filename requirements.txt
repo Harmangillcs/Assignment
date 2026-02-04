@@ -1,0 +1,12 @@
+google-genai
+langchain
+langchain-community
+transformers
+accelerate
+faiss-cpu
+sentence-transformers
+pypdf
+huggingface_hub
+google-generativeai
+python-dotenv
+requests
